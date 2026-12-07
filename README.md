@@ -16,7 +16,7 @@
 - 모델이 맡을 일과 규칙이 맡을 일을 먼저 나눕니다
 - AI 출력은 화면·로그·테스트로 끝까지 확인합니다
 
-## 🛠 GitHub Stack
+## 🛠 Tech Stack
 
 <div align="center">
 
