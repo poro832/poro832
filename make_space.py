@@ -10,7 +10,7 @@ PLANETS = [
     ("LittleBoss", 180, 76, 13, "#d9fbff", "#22a6b8", 38, 0.62),
     ("StudyReel", 255, 108, 12, "#ffd9a8", "#e8590c", 52, 0.33),
     ("FlowTimer", 330, 140, 10, "#d3f9d8", "#2b8a3e", 68, 0.86),
-    ("Sortis", 405, 172, 11, "#eebefa", "#7048e8", 86, 0.50),
+    ("YourConnect", 405, 172, 11, "#eebefa", "#7048e8", 86, 0.50),
 ]
 
 rnd = random.Random(832)
