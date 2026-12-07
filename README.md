@@ -21,8 +21,6 @@
 - 🤖 AI 서비스를 만드는 개발자입니다
 - 🧭 모델이 맡을 일과 규칙이 맡을 일을 먼저 나눕니다
 - 🔍 AI 출력은 화면·로그·테스트로 끝까지 확인합니다
-- 🏆 AI 융합 학술대회 최우수상 (LittleBoss) · 교내 창업경진대회 우수상 (YourConnect)
-- ☁️ AWS Certified AI Practitioner
 
 ## 🛠 GitHub Stack
 
